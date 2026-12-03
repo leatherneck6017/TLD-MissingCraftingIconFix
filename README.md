@@ -1,5 +1,8 @@
 # Missing Crafting Icon Fix
 
+[![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-MissingCraftingIconFix/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-MissingCraftingIconFix/releases)
+[![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-MissingCraftingIconFix/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-MissingCraftingIconFix/releases/latest)
+
 <img width="1920" height="1080" alt="MissingCraftingIconFix_Cover" src="https://github.com/user-attachments/assets/830ea021-af8a-41f7-8204-288133c67e77" />
 
 A lightweight MelonLoader utility mod for **The Long Dark** that restores missing blueprint icons in the crafting menu and eliminates `NullReferenceException` console spam caused by older or unupdated mods.
