@@ -23,6 +23,7 @@ Recent updates to *The Long Dark* changed how the crafting UI loads icons via Un
 
 ## Requirements
 
+* The Long Dark (tested on v2.61)
 * [MelonLoader](https://melonloader.co/download.html) (install whatever version is currently compatible with TLD)
 
 ## Installation
