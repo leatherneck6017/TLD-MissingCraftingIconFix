@@ -41,7 +41,7 @@ Recent updates to *The Long Dark* changed how the crafting UI loads icons via Un
 
 ## AI Disclaimer
 
-AI tools were consulted during the development of this mod as part of my learning process for exploring *The Long Dark*'s IL2CPP APIs, Harmony patching, and troubleshooting. All code was tested and verified in-game.
+AI tools were used during development for research and troubleshooting. All code was reviewed and tested in-game.
 
 ## License
 
