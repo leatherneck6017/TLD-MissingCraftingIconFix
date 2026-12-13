@@ -1,4 +1,8 @@
 <Solution>
+  <Folder Name="/Solution Items/imgs/">
+    <File Path="imgs/MissingCraftingIconFix-thumbnail-4k.png" />
+    <File Path="imgs/MissingCraftingIconFix-thumbnail.png" />
+  </Folder>
   <Project Path="MissingCraftingIconFix.csproj">
     <BuildType Project="Release" />
   </Project>
